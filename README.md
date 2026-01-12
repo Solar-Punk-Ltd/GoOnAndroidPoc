@@ -116,3 +116,8 @@ TODO try to parametrize the calls for calculator
 ### Part II.B Implementing for iOS emulator
 
 TODO
+
+References:
+[Using Golang + Gomobile To Build Android Application](https://dev.to/nikl/using-golang-gomobile-to-build-android-application-with-code-18jo)
+[How to run GoLang code in your React-Native Android application using Expo Go](https://medium.com/@ykanavalik/how-to-run-golang-code-in-your-react-native-android-application-using-expo-go-d4e46438b753)
+[React Native + Go Backend](https://github.com/siddarthkay/react-native-go)
